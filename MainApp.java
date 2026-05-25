@@ -11,7 +11,7 @@ public class MainApp {
         // ================= REGISTRATION =================
         Login login = new Login();
 
-        System.out.println("===== USER REGISTRATION =====");
+        System.out.println("===== USER REGISTRATION ====="); // this is the USER REGISTRATION 
 
 String registrationMessage = "";
 
