@@ -1,0 +1,12 @@
+name: Java CI
+on:
+push:
+branches
+- main
+- Part2 - SendMessgas
+pull request
+branches:
+- main
+jobs:
+build:
+run-on: ubuntu- leatsts
