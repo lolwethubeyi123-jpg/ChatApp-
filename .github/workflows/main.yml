@@ -1,0 +1,14 @@
+name: Java CI with Maven concurrency: 
+
+on:
+push:
+branches :
+- main
+-Part2- SendMessages
+pull regrets:
+branches:
+- main
+jobs
+build:
+runs-on: ubuntu-latest
+
